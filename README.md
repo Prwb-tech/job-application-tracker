@@ -19,7 +19,7 @@ Free, no account, and your data stays in your browser. **[Install from the Chrom
 ## How it works
 
 <p align="center">
-  <img src="job-application-tracker-how-it-works.png" alt="How the Job Tracker extension works: save a job, move it across the board, export to CSV">
+  <img src="job-tracker-how-it-works.png" alt="How the Job Tracker extension works: save a job, move it across the board, export to CSV">
 </p>
 
 ### Job saver: one click, one shortcut, or a right-click
